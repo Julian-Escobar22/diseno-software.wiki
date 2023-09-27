@@ -1,1 +1,0 @@
-Diagramas bloque 6 
