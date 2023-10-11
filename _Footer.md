@@ -5,4 +5,4 @@ Julián Escobar.
 
  
 https://postimg.cc/gallery/zBQPvnK
-Diagramas bloque 7 
+Diagramas bloque 7 Julián Escobar 
